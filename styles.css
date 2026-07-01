@@ -349,17 +349,22 @@ body {
 }
 
 .image-placeholder {
-    width: 100%;
-    height: 100%;
-    background: rgba(255, 255, 255, 0.15);
+    width: 380px;
+    height: 380px;
     border-radius: 50%;
+    overflow: hidden;
     display: flex;
-    align-items: center;
     justify-content: center;
-    font-size: 7rem;
-    color: white;
-    border: 4px solid rgba(255, 255, 255, 0.3);
-    backdrop-filter: blur(10px);
+    align-items: center;
+    background: #ffffff;
+    border: 6px solid #ffffff;
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.25);
+    transition: all 0.4s ease;
+}
+
+.image-placeholder:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 20px 45px rgba(0, 0, 0, 0.35);
 }
 
 .floating-shapes {
@@ -1507,6 +1512,15 @@ section {
     height: 100%;
     object-fit: cover;
     border-radius: 50%;
+    border: 6px solid #ffffff;
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.25);
+    transition: transform 0.4s ease, box-shadow 0.4s ease;
+    display: block;
+}
+
+.profile-img:hover {
+    transform: scale(1.05);
+    box-shadow: 0 20px 45px rgba(0, 0, 0, 0.35);
 }
 .project-card,
 .education-card,
